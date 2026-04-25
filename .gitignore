@@ -1,0 +1,14 @@
+# Ignore virtual env
+env/
+
+# Ignore python version
+.python-version
+
+# Data folder due to size
+data/
+
+# Models folder due to size
+models/
+
+# Kaggle credentials
+kaggle.json
